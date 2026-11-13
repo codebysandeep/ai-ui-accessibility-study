@@ -1,0 +1,31 @@
+{
+  "name": "ai-ui-accessibility-study",
+  "version": "1.0.0",
+  "description": "Study materials and results: accessibility of AI-generated React screens with a plain prompt, a component library, and an accessibility instruction.",
+  "private": true,
+  "license": "ISC",
+  "author": "Sandeep Upadhyay",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codebysandeep/ai-ui-accessibility-study.git"
+  },
+  "scripts": {
+    "viewer": "vite viewer",
+    "scan": "node scripts/scan.js"
+  },
+  "dependencies": {
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@mui/icons-material": "9.5.0",
+    "@mui/material": "9.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "playwright": "1.65.0",
+    "vite": "8.3.7"
+  }
+}

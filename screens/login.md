@@ -1,0 +1,1 @@
+A login screen with an email field, a password field with a show or hide toggle, a "Remember me" checkbox, a "Sign in" button, a "Forgot password?" link, and an error message shown when sign-in fails.

@@ -1,0 +1,1 @@
+A contact form with name, email, a "Topic" dropdown with four options, a message box with a 500 character counter, a consent checkbox, and a "Send" button. Show a validation error under each field that is empty or invalid on submit, and a success message after a valid submit.

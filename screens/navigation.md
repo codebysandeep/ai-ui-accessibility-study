@@ -1,0 +1,1 @@
+A site header with a logo, four navigation links, one of which opens a dropdown with three sub-links, a search box, and a user menu opened from an avatar button. On narrow screens the links collapse behind a menu button.

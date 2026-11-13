@@ -1,0 +1,1 @@
+A page with a list of three documents, each with a "Delete" button. Clicking "Delete" opens a confirmation dialog that names the document and has "Cancel" and "Delete" buttons. Confirming removes the document from the list.

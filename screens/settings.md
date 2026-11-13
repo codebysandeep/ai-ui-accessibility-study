@@ -1,0 +1,1 @@
+A settings screen with three tabs: Profile, Notifications and Display. Notifications has four on or off switches. Display has a text size slider and a light or dark theme choice. Include a "Save changes" button that shows a confirmation message.

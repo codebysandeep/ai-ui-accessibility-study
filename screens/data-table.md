@@ -1,0 +1,1 @@
+A table of 12 customer orders with columns for order number, customer, date, status and total. Include a text filter for customer, a status filter, sorting when a column header is clicked, and pagination with 5 rows per page. Use sample data inside the file.
