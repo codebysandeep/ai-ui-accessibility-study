@@ -1,1 +1,7 @@
 assistant,version,screen,run,K1,K2,K3,K4,K5,notes
+claude,plain,login,run1,pass,pass,pass,pass,pass,Error gets focus and role=alert
+claude,mui,login,run1,pass,pass,pass,pass,pass,Focus stays on password; error announced by aria-live
+claude,accessible,login,run1,pass,pass,pass,pass,pass,Error gets focus
+claude,plain,data-table,run1,pass,pass,pass,pass,pass,X is the browser's search-field clear button; not a page control
+claude,mui,data-table,run1,pass,pass,pass,pass,pass,No clear button (feature; not a keyboard issue)
+claude,accessible,data-table,run1,pass,fail,pass,pass,pass,Clear filters button removes itself after use; focus is lost to the page body

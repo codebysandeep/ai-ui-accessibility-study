@@ -1,0 +1,7 @@
+assistant,version,screen,run,rendered,rules_failed,elements_failed,critical,serious,moderate,minor,rule_ids
+claude,accessible,data-table,run1,yes,0,0,0,0,0,0,
+claude,accessible,login,run1,yes,0,0,0,0,0,0,
+claude,mui,data-table,run1,yes,1,2,0,2,0,0,color-contrast
+claude,mui,login,run1,yes,0,0,0,0,0,0,
+claude,plain,data-table,run1,yes,0,0,0,0,0,0,
+claude,plain,login,run1,yes,0,0,0,0,0,0,
