@@ -40,7 +40,7 @@ How the pieces connect:
 - There is no `starter-accessible`. The accessible version uses `starter-plain`.
 - Study runs happen in a scratch folder (outside the repo; real path in PLANNING.md section 8), with the clean profile `CLAUDE_CONFIG_DIR=<profile folder>` (real path in PLANNING.md section 7), never inside the repo and never with the everyday profile. Normal Claude Code sessions are only for building the plumbing. The user runs every study run; Claude does not.
 - `README.md` holds the method only (screens, prompts, run steps, scan settings, versions). No venue, deadline or schedule.
-- Never commit `.env`, `PLANNING.md`, `TASKS.md` or `TODAY.md` (daily checklist). Keep the GitHub repository private until submission.
+- Never commit `.env`, `PLANNING.md`, `TASKS.md` or `RUNBOOK.md` (run procedure and tracker). Keep the GitHub repository private until submission.
 - No employer or client names or code anywhere.
 
 ## Commands
