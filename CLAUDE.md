@@ -48,6 +48,7 @@ How the pieces connect:
 - `npm install` then `npx playwright install chromium` (one-time setup).
 - `npm run viewer` starts the viewer on port 5173 (`viewer/vite.config.js`, `fs.allow` reaches `../runs`).
 - `npm run scan` starts the viewer itself via the Vite API, scans all runs and rebuilds `results/`. The viewer signals render status through `window.__renderState` (`ok` or `failed`), which the scan waits on.
+- `npm run gen -- <screens> <runs> [versions]` (`scripts/gen.js`) does the study runs in batches with the clean profile from `.env`. The user runs it; Claude never does. Never test it against the real `claude` command: it would make a real study run.
 - To test the plumbing, drop a dummy at `runs/test/plain/login/run1/Screen.jsx`, run the scan, then delete it and the generated results.
 
 One study run by hand (PowerShell, from the scratch folder with the starter copied in and `..\prompt.txt` built from the prompt plus screen text):

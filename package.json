@@ -12,7 +12,8 @@
   },
   "scripts": {
     "viewer": "vite viewer",
-    "scan": "node scripts/scan.js"
+    "scan": "node scripts/scan.js",
+    "gen": "node --env-file-if-exists=.env scripts/gen.js"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",

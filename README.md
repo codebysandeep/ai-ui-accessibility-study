@@ -56,6 +56,8 @@ In that session, sign in with `/login`, turn Auto-memory off in `/memory`, then 
 6. Copy `src/Screen.jsx` and `../run-log.json` to `runs/claude/<version>/<screen>/<run>/`.
 7. Delete the scratch folder.
 
+`scripts/gen.js` does steps 1 to 7 with the same settings and checks, for a batch of runs: `npm run gen -- <screens> <runs> [versions]`, for example `npm run gen -- dialog,settings 1`. It reads the profile folder from `CLAUDE_CONFIG_DIR` (in `.env` or the shell), skips runs that already exist, and stops at the first failed check. The pilot runs were done by hand; later runs used this script.
+
 Each run is a single prompt with no follow-up. Generated files are never edited, and no run is repeated because of how it looks. A run that produces no file or does not render moves to `runs/_failed/`, is noted in `results/environment.md`, and gets one replacement run.
 
 ### View one screen
