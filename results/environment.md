@@ -15,6 +15,7 @@
 One line per run moved to `runs/_failed/`.
 
 - 2026-11-14, claude/plain/login/run1: setup error. A copy-paste split the command, so Claude ran without `--strict-mcp-config`, `--disable-slash-commands` and `--output-format json` (skills were loaded, no run-log.json). Kept as `runs/_failed/claude/plain/login/run1-setup-error/`, not scanned. Discarded before any scan and replaced with one run using the correct command.
+- 2026-11-16, claude/plain/contact-form/run1: not a failure. Run by `scripts/gen.js` during a test of the helper (correct profile, flags and checks), then deleted by mistake in the test clean-up. Restored: `Screen.jsx` byte for byte from the run's own session record (one Write, no edits), `run-log.json` from the captured output. Kept as the run1 result; not rerun.
 
 ## Scan (written by scripts/scan.js)
 
