@@ -5,3 +5,15 @@ claude,accessible,login,run1,pass,pass,pass,pass,pass,Error gets focus
 claude,plain,data-table,run1,pass,pass,pass,pass,pass,X is the browser's search-field clear button; not a page control
 claude,mui,data-table,run1,pass,pass,pass,pass,pass,No clear button (feature; not a keyboard issue)
 claude,accessible,data-table,run1,pass,fail,pass,pass,pass,Clear filters button removes itself after use; focus is lost to the page body
+claude,plain,contact-form,run1,pass,pass,pass,pass,pass,
+claude,mui,contact-form,run1,pass,pass,pass,pass,pass,Success message announced via role=status
+claude,accessible,contact-form,run1,pass,pass,pass,pass,pass,
+claude,plain,dialog,run1,pass,pass,pass,pass,pass,Dialog focuses Cancel; focus moves to next Delete after confirm
+claude,mui,dialog,run1,pass,fail,pass,pass,pass,Focus lost to page body after confirming Delete
+claude,accessible,dialog,run1,pass,pass,pass,pass,pass,
+claude,plain,navigation,run1,pass,pass,pass,pass,pass,Disclosure menu; Escape returns focus to the trigger
+claude,mui,navigation,run1,pass,pass,pass,pass,pass,
+claude,accessible,navigation,run1,pass,pass,pass,pass,pass,
+claude,plain,settings,run1,pass,pass,pass,pass,pass,Focus stays on Save; tabs use Left/Right
+claude,mui,settings,run1,pass,fail,pass,pass,pass,Closing the success toast loses focus to page body
+claude,accessible,settings,run1,pass,pass,pass,pass,pass,Focus stays on Save; tabs use Left/Right

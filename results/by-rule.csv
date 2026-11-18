@@ -1,2 +1,4 @@
 version,rule_id,elements_failed
 mui,color-contrast,2
+mui,label-content-name-mismatch,1
+plain,label-content-name-mismatch,1
