@@ -35,7 +35,7 @@ if (!screenArg || !runArg) {
   versionArg = await rl.question('Versions (Enter for plain,mui,accessible): ')
   rl.close()
 }
-const list = (s, all) => (!s || s.trim() === 'all' ? all : s.split(',').map((x) => x.trim()).filter(Boolean))
+const list = (s, all) => (!s || s.trim() === 'all' ? all : s.split(/[\s,]+/).filter(Boolean)) // PowerShell turns a,b into "a b"
 const screens = list(screenArg, allScreens)
 const runs = list(runArg, []).map((n) => `run${n.replace(/^run/, '')}`)
 const versions = list(versionArg, allVersions)
