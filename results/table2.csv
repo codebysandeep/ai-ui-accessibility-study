@@ -1,0 +1,4 @@
+source,item,plain_pages,mui_pages,accessible_pages,in_all_three
+axe (of 18),color-contrast,0,3,0,no
+axe (of 18),label-content-name-mismatch,2,3,0,no
+keyboard (of 6),K2,0,2,1,no

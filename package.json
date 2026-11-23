@@ -13,7 +13,8 @@
   "scripts": {
     "viewer": "vite viewer",
     "scan": "node scripts/scan.js",
-    "gen": "node --env-file-if-exists=.env scripts/gen.js"
+    "gen": "node --env-file-if-exists=.env scripts/gen.js",
+    "tables": "node scripts/tables.js"
   },
   "dependencies": {
     "@emotion/react": "11.14.0",
