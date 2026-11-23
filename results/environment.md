@@ -22,6 +22,6 @@ One line per run moved to `runs/_failed/`.
 <!-- scan:start -->
 - axe-core: 4.14.0
 - Browser: Chromium 158.0.8127.18
-- Last scan: 2026-11-17T02:21:25.944Z
-- Runs scanned: 18
+- Last scan: 2026-11-23T11:17:01.920Z
+- Runs scanned: 54
 <!-- scan:end -->
