@@ -1,4 +1,6 @@
-source,item,plain_pages,mui_pages,accessible_pages,in_all_three
-axe (of 18),color-contrast,0,3,0,no
-axe (of 18),label-content-name-mismatch,2,3,0,no
-keyboard (of 6),K2,0,2,1,no
+check,plain_fail_pages,mui_fail_pages,accessible_fail_pages,axe_elements_on_those_pages,pages
+K1,0,0,0,0,
+K2,0,2,1,0,accessible/data-table mui/dialog mui/settings
+K3,0,0,0,0,
+K4,0,0,0,0,
+K5,0,0,0,0,

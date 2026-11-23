@@ -36,19 +36,17 @@ for (const s of [...screens, 'all']) {
 }
 write('table1.csv', table1)
 
-// Table 2: every axe rule and keyboard check that failed anywhere, with failing pages per version.
-// axe counts cover all 54 pages (18 per version); keyboard counts cover run1 only (6 per version).
-const table2 = [['source', 'item', ...VERSIONS.map((v) => `${v}_pages`), 'in_all_three']]
-const rules = [...new Set(byRule.map((r) => r.rule_id))].sort()
-for (const rule of rules) {
-  const counts = VERSIONS.map((v) => summary.filter((r) => r.version === v && r.rule_ids.split(/[;| ]+/).includes(rule)).length)
-  table2.push(['axe (of 18)', rule, ...counts, counts.every((c) => c > 0) ? 'yes' : 'no'])
-}
+// Table 2: what axe misses. Per keyboard check, failing run1 pages per version (of 6),
+// the axe failed elements on those same pages, and which pages they are.
+const axeOn = (m) => Number(summary.find((r) => ['version', 'screen', 'run'].every((c) => r[c] === m[c]))?.elements_failed ?? 0)
+const table2 = [['check', ...VERSIONS.map((v) => `${v}_fail_pages`), 'axe_elements_on_those_pages', 'pages']]
 for (const k of CHECKS) {
-  const counts = VERSIONS.map((v) => manual.filter((r) => r.version === v && r[k] !== 'pass').length)
-  if (counts.some((c) => c > 0)) table2.push(['keyboard (of 6)', k, ...counts, counts.every((c) => c > 0) ? 'yes' : 'no'])
+  const fails = manual.filter((r) => r[k] !== 'pass')
+  table2.push([k, ...VERSIONS.map((v) => fails.filter((r) => r.version === v).length),
+    fails.reduce((s, r) => s + axeOn(r), 0), fails.map((r) => `${r.version}/${r.screen}`).join(' ')])
 }
 write('table2.csv', table2)
+const rules = [...new Set(byRule.map((r) => r.rule_id))].sort()
 
 // Figure 2: failed elements by rule and version, grouped horizontal bars with value labels (print, light).
 const W = 640, left = 220, right = 40, barH = 14, gap = 2, groupGap = 22, top = 48
