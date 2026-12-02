@@ -5,8 +5,9 @@
 - Claude Code version: 2.1.296 (Claude Code)
 - Model: claude-opus-5-5 (Claude Opus 5.5)
 - Run setup: clean Claude Code profile (new empty `CLAUDE_CONFIG_DIR`, subscription sign-in, no user configuration, auto-memory off), auto-update off, claude.ai connectors off (`ENABLE_CLAUDEAI_MCP_SERVERS=false`), verified init: no MCP servers, no skills, no memory files, flags `-p --permission-mode acceptEdits --strict-mcp-config --disable-slash-commands --output-format json`, prompt piped on stdin, single shot
-- Run dates: 2026-11-14 (pilot, 6 runs by hand); 2026-11-16 (run1 of contact-form, dialog, navigation, settings: 12 runs, 11 via `scripts/gen.js`)
+- Run dates: 2026-11-14 (pilot, 6 runs by hand); 2026-11-16 (run1 of contact-form, dialog, navigation, settings: 12 runs, 11 via `scripts/gen.js`); 2026-11-18 (run2 and run3 of all six screens: 36 runs via `scripts/gen.js`, no failures)
 - Observed: in non-interactive mode `acceptEdits` blocks shell commands, so Claude cannot run builds or tests; it then writes the file without running it (for example claude/accessible/login/run1 tried `npx vite build`, logged in `permission_denials`)
+- Hands-on checks (results/manual-checks.csv): keyboard and Windows Narrator on all 18 run1 pages, 2026-11-14 to 2026-11-17, Windows 11 Home 26H2 (OS build 26300.9818, the build before the 2026-11-18 update), Google Chrome 157
 - Node.js: v22.17.0
 - OS: Windows 11
 
