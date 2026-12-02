@@ -7,3 +7,7 @@ dist
 save-data.md
 .impeccable
 manuscript/
+.claude/
+~$*
+*.docx
+Thumbs.db
